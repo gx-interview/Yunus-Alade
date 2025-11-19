@@ -48,7 +48,7 @@ merged["total"] = (merged["price_B"] - merged["price_A"]) * merged["Amount"]
 
 df.loc[df["Name_upper"] == "PRODUCTB", "total"] = merged["total"].values
 
-#PRODUCT C
+#IMPURE PRICE LOGIC
 impure_mask = df["Purity_lower"] == "impure"
 df.loc[impure_mask, "Price"] = df.loc[impure_mask, "Price"] * 0.75
 
